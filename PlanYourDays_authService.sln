@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PlanYourDays_authService", "PlanYourDays_authService\PlanYourDays_authService.csproj", "{2CD3E7AC-BE5E-4C9A-83F5-EE34E3FEBF22}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2CD3E7AC-BE5E-4C9A-83F5-EE34E3FEBF22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CD3E7AC-BE5E-4C9A-83F5-EE34E3FEBF22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CD3E7AC-BE5E-4C9A-83F5-EE34E3FEBF22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CD3E7AC-BE5E-4C9A-83F5-EE34E3FEBF22}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {511E626D-FBEA-40ED-87C4-DA6EF6242545}
+	EndGlobalSection
+EndGlobal

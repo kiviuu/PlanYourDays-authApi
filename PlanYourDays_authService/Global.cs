@@ -1,0 +1,10 @@
+﻿global using MongoDB.Bson;
+global using MongoDB.Bson.Serialization.Attributes;
+global using MongoDB.Driver;
+global using PlanYourDays_authService.Models;
+global using Microsoft.AspNetCore.Identity;
+global using PlanYourDays_authService.Models.ResponseModels;
+global using Microsoft.IdentityModel.Tokens;
+global using PlanYourDays_authService.Models.ModelHelpers;
+global using PlanYourDays_authService.Models.ModelErrors;
+global using System.Security.Claims;

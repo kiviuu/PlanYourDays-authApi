@@ -1,0 +1,6 @@
+@PlanYourDays_authService_HostAddress = http://localhost:5214
+
+GET {{PlanYourDays_authService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
